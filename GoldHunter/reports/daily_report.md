@@ -67,3 +67,12 @@
 - CFTC持仓：CFTC Disaggregated Futures Only，COMEX Gold Managed Money。
 - ICE DXY、LBMA金价、CME实时行情通常需要授权；本系统优先使用可自动化抓取的官方公开源。
 - 本报告是风险雷达，不预测明天涨跌，也不构成投资建议。
+
+## 数据抓取提示
+
+- real_yield_10y: FRED DFII10 抓取失败：HTTP Error 403: Forbidden
+- vix: FRED VIXCLS 抓取失败：HTTP Error 403: Forbidden
+- nfci: FRED NFCI 抓取失败：HTTP Error 403: Forbidden
+- sofr: FRED SOFR 抓取失败：HTTP Error 403: Forbidden
+- iorb: FRED IORB 抓取失败：HTTP Error 403: Forbidden
+- reserves: FRED WRESBAL 抓取失败：HTTP Error 403: Forbidden
