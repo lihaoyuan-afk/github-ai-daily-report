@@ -21,7 +21,7 @@
 | 实际利率与美元压力 | 29.6 | 30% | 8.9 | 暂无明显恶化 |
 | 黄金价格结构 | 87.3 | 25% | 21.8 | 黄金价格跌破 MA50；黄金价格跌破 MA100 |
 | ETF资金流压力 | 34.7 | 15% | 5.2 | GLD近20个交易日持仓下降 2.92 吨；GLD近60个交易日持仓下降 33.51 吨 |
-| CFTC持仓拥挤与反转 | 16.2 | 15% | 2.4 | 暂无明显恶化 |
+| CFTC持仓拥挤与反转 | 16.0 | 15% | 2.4 | 暂无明显恶化 |
 | 美元流动性与抛售压力 | 15.6 | 10% | 1.6 | 暂无明显恶化 |
 | 事件风险 | 0.0 | 5% | 0.0 | 暂无明显恶化 |
 
@@ -50,7 +50,7 @@
 
 - 10年实际利率20日变化 2bp，未达到快速上行阈值
 - 美元指数20日涨幅 0.95%，未明显走强
-- Managed Money净多头分位 41%，拥挤度不极端
+- Managed Money净多头分位 40%，拥挤度不极端
 - Managed Money净多头近4周变化 6.1%
 - 高收益债利差未快速扩大
 - VIX未明显飙升
@@ -71,6 +71,10 @@
 ## 数据抓取提示
 
 - real_yield_10y: FRED DFII10 抓取失败：HTTP Error 403: Forbidden
+- us2y_yield: FRED DGS2 抓取失败：HTTP Error 403: Forbidden
+- us10y_yield: FRED DGS10 抓取失败：HTTP Error 403: Forbidden
+- dollar_index: FRED DTWEXBGS 抓取失败：HTTP Error 403: Forbidden
+- hy_oas: FRED BAMLH0A0HYM2 抓取失败：HTTP Error 403: Forbidden
 - vix: FRED VIXCLS 抓取失败：HTTP Error 403: Forbidden
 - nfci: FRED NFCI 抓取失败：HTTP Error 403: Forbidden
 - sofr: FRED SOFR 抓取失败：HTTP Error 403: Forbidden
